@@ -16,13 +16,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Render weekly activity
+      - name: Render weekly activity and tools
         env:
           WAKATIME_OAUTH_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
         run: python3 scripts/wakatime.py
-      - name: Publish changed card
+      - name: Publish changed cards
         run: |
-          git add images/stat.svg
+          git add images/stat.svg images/tools.svg
           if git diff --cached --quiet; then
             echo "Weekly activity is unchanged."
             exit 0
