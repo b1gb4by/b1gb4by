@@ -3,16 +3,31 @@ name: WakaTime status update
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 0 * * *" # 09:17 JST
+
+permissions:
+  contents: write
+
+concurrency: wakatime-${{ github.ref }}
 
 jobs:
-  update-readme:
-    name: Update the WakaTime Stat
+  update-activity:
     runs-on: ubuntu-24.04
+    timeout-minutes: 5
     steps:
-      - uses: avinal/Profile-Readme-WakaTime@master
-        with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          GITHUB_TOKEN: ${{ github.token }}
-          BRANCH: "master"
-          STATS_RANGE: "last_7_days"
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Render weekly activity
+        env:
+          WAKATIME_OAUTH_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
+        run: python3 scripts/wakatime.py
+      - name: Publish changed card
+        run: |
+          git add images/stat.svg
+          if git diff --cached --quiet; then
+            echo "Weekly activity is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update weekly coding activity"
+          git push
