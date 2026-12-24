@@ -8,5 +8,9 @@
 </p>
 
 <p align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=21b7yx6vkj66csord5swswvza&amp;count=5&amp;width=700" width="700" alt="Five most recently played tracks on Spotify" />
+  <img src="./images/tools.svg" width="700" alt="Time spent in AI tools and editors over the same seven days" />
+</p>
+
+<p align="center">
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=21b7yx6vkj66csord5swswvza&amp;count=3&amp;unique=1&amp;width=700&amp;profile=off&amp;duration=1&amp;theme=dark" width="700" alt="Three recent tracks on Spotify" />
 </p>
