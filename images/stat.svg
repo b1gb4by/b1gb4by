@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="292" viewBox="0 0 700 292" role="img" aria-labelledby="title">
-  <title id="title">WakaTime · 10h 49m · Dec 17 – Dec 23, 2026</title>
+  <title id="title">WakaTime · 15h 53m · Dec 18 – Dec 24, 2026</title>
   <defs>
     <linearGradient id="bar" x2="0" y2="1">
       <stop stop-color="#6fc4ff"/><stop offset="1" stop-color="#3982dd"/>
@@ -15,81 +15,81 @@
     <path d="M20 21l5 8 3-5 3 5 5-8" fill="none" stroke="#63b3ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
     <text x="44" y="30" fill="#63b3ff" font-size="16" font-weight="700">WakaTime</text>
     <text x="136" y="30" font-size="16" font-weight="500">Weekly Activity</text>
-    <text x="678" y="29" fill="#a3b1c2" font-size="14" text-anchor="end">Dec 17 – Dec 23, 2026</text>
+    <text x="678" y="29" fill="#a3b1c2" font-size="14" text-anchor="end">Dec 18 – Dec 24, 2026</text>
     <path d="M16 48h668M365 70v200M390 248h286" stroke="#2b3440"/>
-    <text x="24" y="98" font-size="34" font-weight="650">10h 49m</text>
+    <text x="24" y="98" font-size="34" font-weight="650">15h 53m</text>
     <text x="340" y="96" text-anchor="end" fill="#a3b1c2">6 active days</text>
     <path d="M24 143h316M24 192h316" stroke="#293342" stroke-dasharray="3 5"/>
     <path d="M24 242h316" stroke="#36414e"/>
     <g transform="translate(44 242)" text-anchor="middle" font-size="13">
-      <rect x="-14" y="-29.86" width="28" height="29.86" rx="4" fill="url(#bar)"/>
-      <text y="-38.86">1:08</text>
-      <text y="24" fill="#a3b1c2">Thu</text>
-    </g>
-    <g transform="translate(90 242)" text-anchor="middle" font-size="13">
-      <rect x="-14" y="-18.89" width="28" height="18.89" rx="4" fill="url(#bar)"/>
-      <text y="-27.89">0:43</text>
+      <rect x="-14" y="-11.41" width="28" height="11.41" rx="4" fill="url(#bar)"/>
+      <text y="-20.41">0:43</text>
       <text y="24" fill="#a3b1c2">Fri</text>
     </g>
-    <g transform="translate(136 242)" text-anchor="middle" font-size="13">
+    <g transform="translate(90 242)" text-anchor="middle" font-size="13">
       <rect x="-14" y="0.00" width="28" height="0.00" rx="4" fill="url(#bar)"/>
       <text y="-9.00">–</text>
       <text y="24" fill="#a3b1c2">Sat</text>
     </g>
-    <g transform="translate(182 242)" text-anchor="middle" font-size="13">
-      <rect x="-14" y="-7.69" width="28" height="7.69" rx="4" fill="url(#bar)"/>
-      <text y="-16.69">0:17</text>
+    <g transform="translate(136 242)" text-anchor="middle" font-size="13">
+      <rect x="-14" y="-4.64" width="28" height="4.64" rx="4" fill="url(#bar)"/>
+      <text y="-13.64">0:17</text>
       <text y="24" fill="#a3b1c2">Sun</text>
     </g>
-    <g transform="translate(228 242)" text-anchor="middle" font-size="13">
-      <rect x="-14" y="-49.08" width="28" height="49.08" rx="4" fill="url(#bar)"/>
-      <text y="-58.08">1:51</text>
+    <g transform="translate(182 242)" text-anchor="middle" font-size="13">
+      <rect x="-14" y="-29.65" width="28" height="29.65" rx="4" fill="url(#bar)"/>
+      <text y="-38.65">1:51</text>
       <text y="24" fill="#a3b1c2">Mon</text>
     </g>
-    <g transform="translate(274 242)" text-anchor="middle" font-size="13">
-      <rect x="-14" y="-81.78" width="28" height="81.78" rx="4" fill="url(#bar)"/>
-      <text y="-90.78">3:05</text>
+    <g transform="translate(228 242)" text-anchor="middle" font-size="13">
+      <rect x="-14" y="-49.41" width="28" height="49.41" rx="4" fill="url(#bar)"/>
+      <text y="-58.41">3:05</text>
       <text y="24" fill="#a3b1c2">Tue</text>
+    </g>
+    <g transform="translate(274 242)" text-anchor="middle" font-size="13">
+      <rect x="-14" y="-59.82" width="28" height="59.82" rx="4" fill="url(#bar)"/>
+      <text y="-68.82">3:44</text>
+      <text y="24" fill="#a3b1c2">Wed</text>
     </g>
     <g transform="translate(320 242)" text-anchor="middle" font-size="13">
       <rect x="-14" y="-99.00" width="28" height="99.00" rx="4" fill="url(#peak)"/>
-      <text y="-108.00">3:44</text>
-      <text y="24" fill="#a3b1c2">Wed</text>
+      <text y="-108.00">6:12</text>
+      <text y="24" fill="#a3b1c2">Thu</text>
     </g>
     <text x="390" y="85" font-weight="600">Languages</text>
-    <text x="676" y="85" text-anchor="end" font-weight="600">2h 27m</text>
+    <text x="676" y="85" text-anchor="end" font-weight="600">4h 14m</text>
     <rect x="390" y="99" width="286" height="7" rx="3.5" fill="#30363d"/>
     <text x="390" y="272" fill="#a3b1c2">Unclassified</text>
-    <text x="676" y="272" text-anchor="end" fill="#a3b1c2">8h 22m</text>
-    <rect x="390.00" y="99" width="182.22" height="7" fill="#63b3ff" clip-path="url(#track)"/>
+    <text x="676" y="272" text-anchor="end" fill="#a3b1c2">11h 39m</text>
+    <rect x="390.00" y="99" width="127.93" height="7" fill="#63b3ff" clip-path="url(#track)"/>
     <g transform="translate(0 133)">
       <circle cx="395" cy="-5" r="4.5" fill="#63b3ff"/>
-      <text x="411">JavaScript</text>
-      <text x="676" text-anchor="end">1h 34m</text>
+      <text x="411">YAML</text>
+      <text x="676" text-anchor="end">1h 53m</text>
     </g>
-    <rect x="572.22" y="99" width="53.29" height="7" fill="#55d6bc" clip-path="url(#track)"/>
+    <rect x="517.93" y="99" width="107.62" height="7" fill="#55d6bc" clip-path="url(#track)"/>
     <g transform="translate(0 158)">
       <circle cx="395" cy="-5" r="4.5" fill="#55d6bc"/>
-      <text x="411">YAML</text>
-      <text x="676" text-anchor="end">27m</text>
+      <text x="411">JavaScript</text>
+      <text x="676" text-anchor="end">1h 35m</text>
     </g>
-    <rect x="625.51" y="99" width="43.25" height="7" fill="#b099ff" clip-path="url(#track)"/>
+    <rect x="625.55" y="99" width="33.46" height="7" fill="#b099ff" clip-path="url(#track)"/>
     <g transform="translate(0 183)">
       <circle cx="395" cy="-5" r="4.5" fill="#b099ff"/>
       <text x="411">Markdown</text>
-      <text x="676" text-anchor="end">22m</text>
+      <text x="676" text-anchor="end">30m</text>
     </g>
-    <rect x="668.76" y="99" width="4.06" height="7" fill="#ffbc75" clip-path="url(#track)"/>
+    <rect x="659.02" y="99" width="9.44" height="7" fill="#ffbc75" clip-path="url(#track)"/>
     <g transform="translate(0 208)">
       <circle cx="395" cy="-5" r="4.5" fill="#ffbc75"/>
-      <text x="411">JSON</text>
-      <text x="676" text-anchor="end">2m</text>
+      <text x="411">HTML</text>
+      <text x="676" text-anchor="end">8m</text>
     </g>
-    <rect x="672.82" y="99" width="3.18" height="7" fill="#a3b1c2" clip-path="url(#track)"/>
+    <rect x="668.46" y="99" width="7.54" height="7" fill="#a3b1c2" clip-path="url(#track)"/>
     <g transform="translate(0 233)">
       <circle cx="395" cy="-5" r="4.5" fill="#a3b1c2"/>
-      <text x="411">Text</text>
-      <text x="676" text-anchor="end">2m</text>
+      <text x="411">More languages</text>
+      <text x="676" text-anchor="end">7m</text>
     </g>
   </g>
 </svg>
