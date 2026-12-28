@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="186" viewBox="0 0 700 186" role="img" aria-labelledby="title">
-  <title id="title">AI Tools &amp; Editors · Dec 20 – Dec 26, 2026</title>
+  <title id="title">AI Tools &amp; Editors · Dec 21 – Dec 27, 2026</title>
   <rect x=".5" y=".5" width="699" height="185" rx="9" fill="#161b22" stroke="#30363d"/>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" fill="#e6edf3">
     <rect x="17" y="14" width="22" height="20" rx="4" fill="none" stroke="#55d6bc" stroke-width="2"/>
     <path d="M22 20l4 4-4 4m7 0h5" fill="none" stroke="#55d6bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="47" y="30" font-size="16" font-weight="600">AI Tools &amp; Editors</text>
-    <text x="678" y="29" fill="#a3b1c2" font-size="14" text-anchor="end">Dec 20 – Dec 26, 2026</text>
+    <text x="678" y="29" fill="#a3b1c2" font-size="14" text-anchor="end">Dec 21 – Dec 27, 2026</text>
     <path d="M16 48h668" stroke="#2b3440"/>
     <g transform="translate(0 79)">
       <circle cx="28" r="4.5" fill="#55d6bc"/>
       <text x="44" y="5">Codex for VS Code</text>
       <rect x="222" y="-4" width="290" height="8" rx="4" fill="#303b49"/>
-      <rect x="222" y="-4" width="268.56" height="8" rx="4" fill="#55d6bc"/>
-      <text x="598" y="5" text-anchor="end">43h 26m</text>
-      <text x="676" y="5" text-anchor="end" fill="#a3b1c2">92.6%</text>
+      <rect x="222" y="-4" width="275.76" height="8" rx="4" fill="#55d6bc"/>
+      <text x="598" y="5" text-anchor="end">67h 08m</text>
+      <text x="676" y="5" text-anchor="end" fill="#a3b1c2">95.1%</text>
     </g>
     <g transform="translate(0 117)">
       <circle cx="28" r="4.5" fill="#63b3ff"/>
       <text x="44" y="5">VS Code</text>
       <rect x="222" y="-4" width="290" height="8" rx="4" fill="#303b49"/>
-      <rect x="222" y="-4" width="17.67" height="8" rx="4" fill="#63b3ff"/>
+      <rect x="222" y="-4" width="11.74" height="8" rx="4" fill="#63b3ff"/>
       <text x="598" y="5" text-anchor="end">2h 51m</text>
-      <text x="676" y="5" text-anchor="end" fill="#a3b1c2">6.1%</text>
+      <text x="676" y="5" text-anchor="end" fill="#a3b1c2">4.0%</text>
     </g>
     <g transform="translate(0 155)">
       <circle cx="28" r="4.5" fill="#ff986f"/>
       <text x="44" y="5">Claude Code</text>
       <rect x="222" y="-4" width="290" height="8" rx="4" fill="#303b49"/>
-      <rect x="222" y="-4" width="3.77" height="8" rx="4" fill="#ff986f"/>
+      <rect x="222" y="-4" width="2.51" height="8" rx="4" fill="#ff986f"/>
       <text x="598" y="5" text-anchor="end">37m</text>
-      <text x="676" y="5" text-anchor="end" fill="#a3b1c2">1.3%</text>
+      <text x="676" y="5" text-anchor="end" fill="#a3b1c2">0.9%</text>
     </g>
   </g>
 </svg>
